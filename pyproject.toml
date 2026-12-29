@@ -8,6 +8,7 @@ repository = 'https://github.com/SneaksAndData/anti-clustering'
 license = 'Apache-2.0'
 
 [tool.poetry.dependencies]
+cahelper = {path = "cahelper"}
 python = ">=3.8"
 ortools = "^9.6"
 pandas = "^2.0.0"
